@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc">
+  <title id="title">Neon Jianghu — motion reel 01</title>
+  <desc id="desc">A moonlit mountain and pagoda skyline in electric blue and violet.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080e22"/><stop offset=".62" stop-color="#182354"/><stop offset="1" stop-color="#08121d"/></linearGradient>
+    <linearGradient id="glow" x2="1"><stop stop-color="#f541c9"/><stop offset=".55" stop-color="#754cff"/><stop offset="1" stop-color="#36cfff"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#e6f8ff"/><stop offset=".72" stop-color="#8fdcff"/><stop offset="1" stop-color="#3976ba"/></radialGradient>
+  </defs>
+  <rect width="800" height="340" rx="20" fill="url(#sky)"/>
+  <circle cx="180" cy="105" r="54" fill="#55cfff" opacity=".12"/><circle cx="180" cy="105" r="38" fill="url(#moon)"/>
+  <path d="M0 225 95 155l55 40 90-105 93 110 71-67 89 92 86-128 117 105 104-76v214H0Z" fill="#101a3a"/>
+  <path d="M0 255 112 191l71 51 113-81 93 90 93-54 88 60 96-79 134 79v83H0Z" fill="#11162b"/>
+  <path d="M0 293 140 244l83 47 111-64 95 54 95-46 94 53 81-34 101 38v48H0Z" fill="#070d18"/>
+  <g fill="#11142a" stroke="#8262ff" stroke-width="3">
+    <path d="M507 174h167v9H507zM523 160h135l-18-14h-99zM539 143h103l-17-14h-69zM553 125h74l-15-13h-45z"/>
+    <path d="M526 183v71m131-71v71M547 184v50m90-50v50" stroke="#35cfff" stroke-width="2"/>
+  </g>
+  <g fill="#fa55d0" opacity=".9"><circle cx="531" cy="205" r="3"/><circle cx="651" cy="205" r="3"/><circle cx="558" cy="215" r="2"/><circle cx="626" cy="215" r="2"/></g>
+  <path d="M32 24h736v292H32z" fill="none" stroke="url(#glow)" stroke-width="2" opacity=".85"/>
+  <path d="M48 40h130M622 40h130M48 300h130M622 300h130" stroke="#55dfff" stroke-width="4" opacity=".8"/>
+  <text x="52" y="265" fill="#eaf4ff" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="5">FIELD LOG  /  01</text>
+  <text x="52" y="292" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="2">NEON JIANGHU</text>
+  <text x="748" y="292" text-anchor="end" fill="#8eeaff" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">PLAY REEL ↗</text>
+</svg>
