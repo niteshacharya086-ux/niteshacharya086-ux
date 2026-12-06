@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cyberpunk-banner.gif" alt="A neon cyberpunk city above a moonlit Jianghu landscape" width="100%" />
+<img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/cyberpunk-banner.gif" alt="A neon cyberpunk city above a moonlit Jianghu landscape" width="100%" />
 
 <h1>STRAW_NITESH.07</h1>
 
