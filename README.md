@@ -30,7 +30,7 @@ An interactive planner for organizing team rosters, map positions, and battle pl
 
 Two cyberpunk scenes now blend into a silent, full-screen background loop. Open the cinematic page to experience them, then jump straight into the planner.
 
-<p align="center"><a href="https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/">✦ ENTER THE CINEMATIC EXPERIENCE ↗</a></p>
+<p align="center"><a href="https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/?v=081e5ed">✦ ENTER THE CINEMATIC EXPERIENCE ↗</a></p>
 
 ## Around the profile
 
