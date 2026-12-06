@@ -1,57 +1,44 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/profile-nebula.png" alt="Colorful cosmic nebula profile artwork" width="100%" />
+<video autoplay muted loop playsinline controls width="100%" poster="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/profile-chip-core.png">
+  <source src="https://niteshacharya086-ux.github.io/niteshacharya086-ux/media/cyberpunk-reel-01.mp4" type="video/mp4" />
+</video>
 
 <br />
 
-<sub>✦ &nbsp; JIANGHU FIELD NOTES &nbsp; · &nbsp; GUILD STRATEGY &nbsp; · &nbsp; CREATIVE BUILDS &nbsp; ✦</sub>
+<sub>✦ &nbsp; WEB PROJECTS &nbsp; · &nbsp; INTERACTIVE TOOLS &nbsp; · &nbsp; VISUAL EXPERIMENTS &nbsp; ✦</sub>
 
 # STRAW_NITESH.07
 
-### Plan the next move.
+### Building for the web, one idea at a time.
 
-I build browser experiences that help guilds prepare, coordinate, and share their strategy.
+I create web projects, browser tools, and visual experiments. This is where I share what I’m building and learning.
 
-<a href="https://niteshacharya086-ux.github.io/strawberry-planner/"><strong>⚔ ENTER THE WAR COUNCIL ↗</strong></a>
-
-&nbsp; [◈ Source code](https://github.com/niteshacharya086-ux/strawberry-planner) &nbsp; · &nbsp; [▶ Motion reels](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/)
+[◈ Explore my projects](https://github.com/niteshacharya086-ux?tab=repositories) &nbsp; · &nbsp; [▶ More motion studies](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/)
 
 </div>
 
 ---
 
-## STRAW · WHERE WINDS MEET STRATEGY PLANNER
+## FEATURED PROJECT · STRAW STRATEGY PLANNER
 
-An interactive command board for **team rosters, builds, map positions, and battle plans**. Prepare with separate image and video map editors, then present the plan in a full-screen preview.
-
-<div align="center">
-
-| **FIELD INTELLIGENCE** | **TACTICAL SYSTEMS** | **PLANNER CORE** |
-|:---:|:---:|:---:|
-| <a href="https://niteshacharya086-ux.github.io/strawberry-planner/"><img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/profile-network-globe.png" alt="Digital globe and network" width="250" /></a> | <a href="https://github.com/niteshacharya086-ux/strawberry-planner"><img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/profile-circuit-board.png" alt="Circuit board network" width="250" /></a> | <a href="https://niteshacharya086-ux.github.io/strawberry-planner/"><img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/profile-chip-core.png" alt="Glowing processor core" width="250" /></a> |
-| Map awareness | Strategy tools | Team planning |
-
-**[LAUNCH STRAW →](https://niteshacharya086-ux.github.io/strawberry-planner/)**
-
-</div>
-
-## CINEMATIC FIELD LOG
-
-Two cyberpunk scenes from my visual experiments. Open the gallery to play either reel.
+An interactive planning tool for organizing teams, builds, map positions, and battle plans. It includes separate image and video editors, drawing tools, and a full-screen presentation mode.
 
 <div align="center">
 
-[▶ REEL 01 · NEON JIANGHU](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-01) &nbsp; · &nbsp; [▶ REEL 02 · AFTER DARK](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-02)
+**[Open the planner →](https://niteshacharya086-ux.github.io/strawberry-planner/)** &nbsp; · &nbsp; [View its source](https://github.com/niteshacharya086-ux/strawberry-planner)
 
 </div>
+
+## MORE MOTION
+
+[▶ Reel 01 · Processor](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-01) &nbsp; · &nbsp; [▶ Reel 02 · Digital world](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-02)
 
 ---
 
 <div align="center">
 
-**THE WAY OF THE BUILD**  
-Useful tools · clear plans · a little Jianghu spirit
-
-[GitHub · @niteshacharya086-ux](https://github.com/niteshacharya086-ux) &nbsp; · &nbsp; [STRAW Planner](https://niteshacharya086-ux.github.io/strawberry-planner/)
+**WEB BUILDS · TOOLS · CREATIVE EXPERIMENTS**  
+[GitHub · @niteshacharya086-ux](https://github.com/niteshacharya086-ux)
 
 </div>
