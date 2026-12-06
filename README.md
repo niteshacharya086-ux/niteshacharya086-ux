@@ -1,47 +1,39 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/cyberpunk-banner.gif" alt="A neon cyberpunk city above a moonlit Jianghu landscape" width="100%" />
-
-<h1>STRAW_NITESH.07</h1>
-
-<p><strong>Building practical tools with a little creative energy.</strong></p>
-
-<p>
-  <a href="https://niteshacharya086-ux.github.io/strawberry-planner/">Open the STRAW Strategy Planner</a>
-  ·
-  <a href="https://github.com/niteshacharya086-ux/strawberry-planner">View the project on GitHub</a>
-</p>
-
+  <img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/cyberpunk-banner.gif" alt="A neon cyberpunk city above a moonlit Jianghu landscape" width="100%" />
+  <h1>STRAW_NITESH.07</h1>
+  <p><strong>Building practical tools with a little creative energy.</strong></p>
+  <p><a href="https://niteshacharya086-ux.github.io/strawberry-planner/">⚔ Open the STRAW Strategy Planner</a> &nbsp; · &nbsp; <a href="https://github.com/niteshacharya086-ux/strawberry-planner">View the project on GitHub</a></p>
 </div>
 
 ---
 
-## What I’m building
+## ✦ THE FIELD BOARD
 
-I’m working on browser-based tools that make planning and creative projects easier to use and share.
+<p align="center"><sub>STRATEGY · CREATION · MOTION</sub></p>
 
-### STRAW · Where Winds Meet Strategy Planner
+### STRAW · WHERE WINDS MEET STRATEGY PLANNER
 
-An interactive planner for organizing team rosters, map positions, and battle plans. It includes separate image and video map editors and a full-screen strategy preview.
+An interactive command board for organizing team rosters, map positions, and battle plans, with separate image and video map editors and a full-screen strategy preview.
 
-**[Launch the planner →](https://niteshacharya086-ux.github.io/strawberry-planner/)**
+<p align="center"><a href="https://niteshacharya086-ux.github.io/strawberry-planner/"><strong>⚔ &nbsp; ENTER THE PLANNER &nbsp; ↗</strong></a></p>
 
-## Cinematic motion
+---
 
-Two cyberpunk scenes now blend into a silent, full-screen background loop. Open the cinematic page to experience them, then jump straight into the planner.
+## ✦ CINEMATIC FIELD LOG
 
-<p align="center"><a href="https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/?v=081e5ed">✦ ENTER THE CINEMATIC EXPERIENCE ↗</a></p>
+Two cyberpunk scenes flow together as a silent looping visual, embedded right here on the profile.
 
-## Around the profile
+<p align="center"><a href="https://niteshacharya086-ux.github.io/strawberry-planner/"><img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/cyberpunk-banner.gif" alt="Looping cyberpunk motion — click to open the STRAW Strategy Planner" width="100%" /></a></p>
+
+<p align="center"><sub>01 · NEON JIANGHU &nbsp;&nbsp; / &nbsp;&nbsp; 02 · AFTER DARK</sub><br /><strong><a href="https://niteshacharya086-ux.github.io/strawberry-planner/">⚔ &nbsp; ENTER THE PLANNER &nbsp; ↗</a></strong></p>
+
+---
+
+## AROUND THE PROFILE
 
 I’m interested in making digital experiences that feel clear, useful, and memorable. This profile is a home for current projects and visual experiments—more builds will appear here as they’re ready.
 
 <div align="center">
-
-<a href="https://github.com/niteshacharya086-ux">GitHub · @niteshacharya086-ux</a>
-
-<br /><br />
-
-<sub>BUILD · CREATE · REFINE</sub>
-
+  <a href="https://github.com/niteshacharya086-ux">GitHub · @niteshacharya086-ux</a><br /><br />
+  <sub>BUILD · CREATE · REFINE</sub>
 </div>
