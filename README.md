@@ -26,16 +26,11 @@ An interactive planner for organizing team rosters, map positions, and battle pl
 
 **[Launch the planner →](https://niteshacharya086-ux.github.io/strawberry-planner/)**
 
-## Motion reels
+## Cinematic motion
 
-Two visual clips included with this profile. Open the reel gallery to play either full-quality video in your browser.
+Two cyberpunk scenes now blend into a silent, full-screen background loop. Open the cinematic page to experience them, then jump straight into the planner.
 
-| Reel | Play |
-|:--|:--|
-| 01 · Cyberpunk scene | [▶ Play reel 01](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-01) |
-| 02 · Cyberpunk scene | [▶ Play reel 02](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-02) |
-
-<p align="center"><a href="https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/">Open the motion reel gallery ↗</a></p>
+<p align="center"><a href="https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/">✦ ENTER THE CINEMATIC EXPERIENCE ↗</a></p>
 
 ## Around the profile
 
