@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cyberpunk-banner.gif" alt="STRAW — a moonlit Jianghu skyline in electric blue and violet" width="100%" />
+<img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/cyberpunk-banner.gif" alt="STRAW — a moonlit Jianghu skyline in electric blue and violet" width="100%" />
 
 <br />
 
@@ -23,8 +23,9 @@ Right now, I’m building a tactical planner for **Where Winds Meet** guilds.
 
 ### FIELD RECORD
 
-<a href="https://github-readme-stats.vercel.app/api?username=niteshacharya086-ux&show_icons=true&hide_border=true&bg_color=0d1117&title_color=77d8ff&icon_color=cf8bff&text_color=d9e5f2"><img height="160" src="https://github-readme-stats.vercel.app/api?username=niteshacharya086-ux&show_icons=true&hide_border=true&bg_color=0d1117&title_color=77d8ff&icon_color=cf8bff&text_color=d9e5f2&rank_icon=github" alt="GitHub profile statistics" /></a>
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshacharya086-ux&layout=compact&hide_border=true&bg_color=0d1117&title_color=77d8ff&text_color=d9e5f2"><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshacharya086-ux&layout=compact&hide_border=true&bg_color=0d1117&title_color=77d8ff&text_color=d9e5f2" alt="Most used languages across public repositories" /></a>
+| **ACTIVE MISSION** | **CURRENT BUILD** | **VISUAL LOG** |
+|:---:|:---:|:---:|
+| Make planning clear and shareable | STRAW · Where Winds Meet | Two cinematic motion reels |
 
 </div>
 
@@ -54,7 +55,7 @@ Two cyberpunk scenes flow together in the animated header above. The full reels 
 
 | **01 · NEON JIANGHU** | **02 · AFTER DARK** |
 |:---:|:---:|
-| [![Reel 01 — neon Jianghu](assets/reel-01-card.svg)](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-01) | [![Reel 02 — after dark](assets/reel-02-card.svg)](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-02) |
+| [![Reel 01 — neon Jianghu](https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/reel-01-card.svg)](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-01) | [![Reel 02 — after dark](https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/reel-02-card.svg)](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-02) |
 | [▶ Play reel 01](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-01) | [▶ Play reel 02](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-02) |
 
 </div>
