@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="330" viewBox="0 0 1440 330" role="img" aria-labelledby="title desc">
+  <title id="title">STRAW field command — Where Winds Meet strategy planner</title>
+  <desc id="desc">An illustrated tactical map panel highlighting roster planning, map tactics, and battle presentation.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#101d30"/><stop offset=".55" stop-color="#101629"/><stop offset="1" stop-color="#21152c"/></linearGradient>
+    <linearGradient id="trim"><stop stop-color="#67e5ff"/><stop offset=".53" stop-color="#7b8dff"/><stop offset="1" stop-color="#e291df"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#35b9ff" stop-opacity=".25"/><stop offset="1" stop-color="#35b9ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1440" height="330" rx="22" fill="url(#panel)"/>
+  <rect x="2" y="2" width="1436" height="326" rx="20" fill="none" stroke="url(#trim)" stroke-width="3"/>
+  <ellipse cx="1120" cy="150" rx="350" ry="205" fill="url(#aura)"/>
+  <g fill="none" stroke="#8bb6d7" opacity=".18" stroke-width="2">
+    <path d="M800 35c102 31 85 63 181 70s103-34 181-16 124 78 232 64M780 68c88 32 107 65 201 69s125-31 198-2 115 67 204 61M790 114c103 3 128 53 221 63s145-22 200 14 99 57 187 43M850 170c92-15 117 35 198 40s119-16 177 15 98 36 153 30M824 219c84-7 143 26 219 30s124-15 177 3 81 30 153 27M882 274c105-37 182 18 266-5s127-46 206-25"/>
+    <path d="M970 18c-15 62 15 95 3 145s-47 83-35 155m160-283c-30 48-11 90 11 125s5 79 26 122m141-261c-27 47-4 85 24 126s12 70 35 103"/>
+  </g>
+  <path d="M865 83c49 25 92 47 137 61m119-58 40 80m100-93-43 89m-270 64 52-45 50 34 53-65 48 48 54-66 82 95" fill="none" stroke="#71e2ff" stroke-width="4" opacity=".85"/>
+  <g fill="#ffcc79" stroke="#201c2a" stroke-width="4"><circle cx="1000" cy="144" r="14"/><circle cx="1130" cy="86" r="14"/><circle cx="1248" cy="163" r="14"/><circle cx="1087" cy="232" r="14"/></g>
+  <g fill="#07101d" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle"><text x="1000" y="149">A</text><text x="1130" y="91">B</text><text x="1248" y="168">C</text><text x="1087" y="237">D</text></g>
+  <path d="M64 46h176M64 283h176M764 46h88M1340 46h40M1340 283h40" stroke="#74e4ff" stroke-width="5"/>
+  <text x="74" y="92" fill="#7eeaff" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="6">GUILD COMMAND / 001</text>
+  <text x="70" y="151" fill="#f4f7ff" font-family="Georgia,serif" font-size="43" font-weight="700">Plan as one.</text>
+  <text x="74" y="190" fill="#c4d4e7" font-family="Segoe UI,Arial,sans-serif" font-size="20">Roster · builds · map positions · battle plans</text>
+  <path d="M74 220h555" stroke="url(#trim)" stroke-width="2"/>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#e2ecfa">
+    <text x="75" y="258">01  ROSTER</text><text x="270" y="258">02  MAP TACTICS</text><text x="520" y="258">03  PRESENT</text>
+  </g>
+  <path d="M227 246v22m270-22v22" stroke="#8ba9c9" stroke-width="2" opacity=".6"/>
+  <text x="1362" y="301" text-anchor="end" fill="#b7d7ee" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">OPEN THE WAR COUNCIL ↗</text>
+</svg>

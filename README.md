@@ -1,55 +1,44 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/cyberpunk-banner.gif" alt="STRAW — a moonlit Jianghu skyline in electric blue and violet" width="100%" />
+<img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/straw-guild-hero.svg" alt="STRAW — Where Winds Meet tactical planner, a cinematic Jianghu war council scene" width="100%" />
 
 <br />
 
-<sub>⟡ &nbsp; JIANGHU FIELD NOTES &nbsp; · &nbsp; GUILD STRATEGY &nbsp; · &nbsp; CREATIVE BUILDS &nbsp; ⟡</sub>
+<sub>⟡ &nbsp; JIANGHU FIELD NOTES &nbsp; / &nbsp; GUILD STRATEGY &nbsp; / &nbsp; CREATIVE BUILDS &nbsp; ⟡</sub>
 
 # STRAW_NITESH.07
 
-### Building tools for the next move.
+### Plan the next move.
 
-I make browser-based experiences that help people plan, create, and share.  
-Right now, I’m building a tactical planner for **Where Winds Meet** guilds.
+I build browser experiences that help guilds prepare, coordinate, and share their strategy.
 
-[⚔ Open the planner](https://niteshacharya086-ux.github.io/strawberry-planner/) &nbsp; · &nbsp; [◈ Explore the source](https://github.com/niteshacharya086-ux/strawberry-planner) &nbsp; · &nbsp; [▶ Watch the reels](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/)
+<a href="https://niteshacharya086-ux.github.io/strawberry-planner/"><strong>⚔ ENTER THE WAR COUNCIL ↗</strong></a>
+
+&nbsp; [◈ Source code](https://github.com/niteshacharya086-ux/strawberry-planner) &nbsp; · &nbsp; [▶ Motion reels](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/)
 
 </div>
 
 ---
+
+## CURRENT CAMPAIGN
+
+### STRAW · Where Winds Meet Strategy Planner
+
+An interactive command board for **team rosters, builds, map positions, and battle plans**. Prepare with separate image and video map editors, then present the plan in full-screen preview.
 
 <div align="center">
 
-### FIELD RECORD
+<a href="https://niteshacharya086-ux.github.io/strawberry-planner/"><img src="https://raw.githubusercontent.com/niteshacharya086-ux/niteshacharya086-ux/main/assets/straw-mission-card.svg" alt="Open STRAW: roster planning, tactical map marking, and strategy presentation" width="100%" /></a>
 
-| **ACTIVE MISSION** | **CURRENT BUILD** | **VISUAL LOG** |
-|:---:|:---:|:---:|
-| Make planning clear and shareable | STRAW · Where Winds Meet | Two cinematic motion reels |
+<br />
 
-</div>
-
----
-
-## ⚔ STRAW · Where Winds Meet Strategy Planner
-
-An interactive guild planning board for **team rosters, builds, map positions, and battle plans**. The planner brings image and video map editing together with a full-screen strategy preview, so a team can prepare and present a plan in one place.
-
-<div align="center">
-
-| &nbsp; ROSTER &nbsp; | &nbsp; MAP TACTICS &nbsp; | &nbsp; PRESENTATION &nbsp; |
-|:---:|:---:|:---:|
-| Organize members and builds | Mark positions and draw routes | Share a full-screen plan |
-
-**[ENTER THE WAR COUNCIL →](https://niteshacharya086-ux.github.io/strawberry-planner/)**
+**[LAUNCH THE PLANNER →](https://niteshacharya086-ux.github.io/strawberry-planner/)**
 
 </div>
 
----
+## CINEMATIC FIELD LOG
 
-## ◈ CINEMATIC FIELD LOG
-
-Two cyberpunk scenes flow together in the animated header above. The full reels are also available to play in the gallery.
+Two cyberpunk scenes made for this profile. Select a scene to open its video in the reel gallery.
 
 <div align="center">
 
@@ -60,14 +49,13 @@ Two cyberpunk scenes flow together in the animated header above. The full reels 
 
 </div>
 
-## ✦ THE WAY OF THE BUILD
-
-I care about making digital tools feel **clear, useful, and memorable**. STRAW is my current field project: a practical guild planner shaped around the strategy and atmosphere of *Where Winds Meet*.
+---
 
 <div align="center">
 
-[GitHub profile](https://github.com/niteshacharya086-ux) &nbsp; · &nbsp; [Planner](https://niteshacharya086-ux.github.io/strawberry-planner/) &nbsp; · &nbsp; [Motion gallery](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/)
+**THE WAY OF THE BUILD**  
+Useful tools. Clear plans. A little Jianghu spirit.
 
-<sub>BUILD WITH PURPOSE · PLAN THE NEXT MOVE</sub>
+[GitHub · @niteshacharya086-ux](https://github.com/niteshacharya086-ux) &nbsp; · &nbsp; [STRAW Planner](https://niteshacharya086-ux.github.io/strawberry-planner/)
 
 </div>
