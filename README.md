@@ -28,12 +28,14 @@ An interactive planner for organizing team rosters, map positions, and battle pl
 
 ## Motion reels
 
-Two visual clips included with this profile. Open either file to play it on GitHub.
+Two visual clips included with this profile. Open the reel gallery to play either full-quality video in your browser.
 
 | Reel | Play |
 |:--|:--|
-| 01 · Cyberpunk scene | [▶ Open reel 01](media/cyberpunk-reel-01.mp4) |
-| 02 · Cyberpunk scene | [▶ Open reel 02](media/cyberpunk-reel-02.mp4) |
+| 01 · Cyberpunk scene | [▶ Play reel 01](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-01) |
+| 02 · Cyberpunk scene | [▶ Play reel 02](https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/#reel-02) |
+
+<p align="center"><a href="https://niteshacharya086-ux.github.io/niteshacharya086-ux/reels/">Open the motion reel gallery ↗</a></p>
 
 ## Around the profile
 
